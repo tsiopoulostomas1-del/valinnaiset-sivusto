@@ -18,6 +18,16 @@ function hae_kayttaja(int $id): ?array
     return $kysely->fetch() ?: null;
 }
 
+/** Kaikki käyttäjät tietyllä roolilla. */
+function hae_kayttajat_roolilla(string $rooli): array
+{
+    $kysely = yhteys()
+        ->prepare('SELECT id, sahkoposti, nimi, rooli, ryhma FROM kayttaja WHERE rooli = ? ORDER BY nimi');
+    $kysely->execute([$rooli]);
+
+    return $kysely->fetchAll();
+}
+
 /** Onko sähköposti jo jollakulla muulla kuin käyttäjällä $id? */
 function sahkoposti_kaytossa(string $sahkoposti, ?int $id): bool
 {
