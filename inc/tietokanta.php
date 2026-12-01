@@ -22,4 +22,4 @@ function yhteys(): PDO
     }
 
     return $pdo;
-}
+} 
