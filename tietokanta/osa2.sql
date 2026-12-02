@@ -1,6 +1,8 @@
 -- Ammatilliset valinnaiset: tietokanta, osa 2.
 -- Aja kerran phpMyAdminin SQL-välilehdellä luonti.sql:n jälkeen.
 
+SET NAMES utf8mb4;
+
 USE valinnaiset;
 
 CREATE TABLE aine (

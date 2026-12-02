@@ -387,6 +387,29 @@ button.painike-linkki:hover {
   font-weight: 600;
 }
 
+/* 16. Käyttäjälistan suodatin */
+.suodatin {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.suodatin label {
+  margin-bottom: 0;
+}
+
+.suodatin select {
+  width: auto;
+  margin-bottom: 0;
+}
+
+.suodatin button {
+  width: auto;
+  margin-top: 0;
+}
+
 /* 17. Kentän ohje */
 .kentan-ohje {
   margin: 0.25rem 0 0;

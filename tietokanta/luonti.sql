@@ -1,6 +1,8 @@
 -- Ammatilliset valinnaiset: tietokanta, osa 1.
 -- Aja kerran phpMyAdminin SQL-välilehdellä.
 
+SET NAMES utf8mb4;
+
 CREATE DATABASE valinnaiset
   CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 

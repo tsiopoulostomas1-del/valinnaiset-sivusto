@@ -4,7 +4,12 @@ require __DIR__ . '/inc/kayttajat.php';
 
 vaadi_rooli(['paakayttaja']);
 
-$kayttajat = hae_kayttajat();
+$rooli = $_GET['rooli'] ?? '';
+if (!is_string($rooli) || !isset(ROOLIT[$rooli])) {
+    $rooli = '';
+}
+
+$kayttajat = $rooli === '' ? hae_kayttajat() : hae_kayttajat_roolilla($rooli);
 
 $otsikko = 'Käyttäjien ylläpito';
 require __DIR__ . '/osat/ylaosa.php';
